@@ -11,7 +11,7 @@ Today, planning a trip is just tiresome as there hoping with lot fun engaging al
 
 So planned develop web-based system for that, which automates the process and activities of a travel and tourism agency. Also maintained centralized repository of all related information. Here can easily access relevant information and can make necessary travel arrangements. By this can decide about places want to visit , booking via online for travel and accommodation
 
-## 3. Characteristics
+
 
 
 
